@@ -33,6 +33,9 @@ Functional lead at a banking software consultancy, working across middleware int
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![SoapUI](https://img.shields.io/badge/SoapUI-363636?style=flat-square)
+![JIRA](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+![Apigee](https://img.shields.io/badge/Apigee-FC4C02?style=flat-square&logo=googlecloud&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![Apigee](https://img.shields.io/badge/Apigee-363636?style=flat-square)
+![SoapUI](https://img.shields.io/badge/SoapUI-6CB33F?style=flat-square&logoColor=white)
+
+
